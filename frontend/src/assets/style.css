@@ -1,0 +1,317 @@
+/* RESET GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  }
+  
+  body {
+    background: #F5F7FA;
+    color: #1A3D5C;
+  }
+  
+  /* ---------- HEADER ---------- */
+  .app-header {
+    background: #A7D8F0;
+    padding: 20px 40px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+  }
+  
+  .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .app-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1A3D5C;
+  }
+  
+  .app-subtitle {
+    font-size: 14px;
+    color: #2F4F6F;
+  }
+  
+  .current-date {
+    font-size: 15px;
+    font-weight: 500;
+    color: #1A3D5C;
+    background: rgba(255,255,255,0.4);
+    padding: 6px 12px;
+    border-radius: 8px;
+  }
+  
+  /* ---------- MAIN CONTAINER ---------- */
+  .app-main {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  /* ---------- FOOTER ---------- */
+  .app-footer {
+    text-align: center;
+    padding: 15px;
+    background: #A7D8F0;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #1A3D5C;
+  }
+  
+  /* ---------- PAGE WRAPPER ---------- */
+  .page-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .fiche-container {
+    width: 900px;
+    max-width: 95%;
+  }
+  
+  /* ---------- HEAD TITLE ---------- */
+  .header-section {
+    text-align: center;
+    margin-bottom: 25px;
+  }
+  
+  .title {
+    font-size: 32px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    color: #1A3D5C;
+  }
+  
+  .period,
+  .employee-id {
+    font-size: 16px;
+    color: #7A8A9E;
+    margin-top: 4px;
+  }
+  
+  /* ---------- CARDS ---------- */
+  .card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+    transition: transform 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-3px);
+  }
+  
+  .card-header h2 {
+    font-size: 20px;
+    color: #1A3D5C;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  
+  /* ---------- INFO GRID ---------- */
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  
+  .full-width {
+    grid-column: span 2;
+  }
+  
+  .info-label {
+    font-size: 14px;
+    color: #7A8A9E;
+  }
+  
+  .info-value {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1A3D5C;
+  }
+  
+  /* ---------- LINE ITEMS ---------- */
+  .line-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+  }
+  
+  .item-value.positive {
+    color: #2E8B57;
+  }
+  
+  .item-value.negative {
+    color: #D9534F;
+  }
+  
+  .total-line {
+    border-top: 1px solid #E2EBF2;
+    padding-top: 12px;
+  }
+  
+  .total-value {
+    font-weight: 700;
+  }
+  
+  /* ---------- NET FINAL ---------- */
+  .net-final {
+    background: #A7D8F0;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .net-label {
+    font-size: 16px;
+    color: #1A3D5C;
+  }
+  
+  .net-amount {
+    font-size: 24px;
+    font-weight: 800;
+    margin-top: 8px;
+    color: #1A3D5C;
+  }
+  
+  /* ---------- LOADING & ERROR ---------- */
+  .status-message {
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+    border-radius: 12px;
+    background: #FFFFFF;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  }
+  
+  .status-message.loading {
+    color: #1A3D5C;
+  }
+  
+  .status-message.error {
+    color: #D9534F;
+  }
+  
+  /* ---------- SPINNER ---------- */
+  .spinner {
+    width: 30px;
+    height: 30px;
+    border: 4px solid #A7D8F0;
+    border-top-color: #1A3D5C;
+    border-radius: 50%;
+    margin: auto;
+    margin-bottom: 10px;
+    animation: spin 0.9s linear infinite;
+  }
+  
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  
+  /* ---------- SEARCH CARD (EmployeForm.vue) ---------- */
+  .search-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+  }
+  
+  .search-card {
+    width: 500px;
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  }
+  
+  .card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .header-icon {
+    font-size: 25px;
+    margin-right: 12px;
+  }
+  
+  .card-title {
+    font-size: 22px;
+    color: #1A3D5C;
+    font-weight: 700;
+  }
+  
+  .card-description {
+    font-size: 14px;
+    color: #7A8A9E;
+  }
+  
+  /* ---------- FORM ---------- */
+  .form-label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #1A3D5C;
+  }
+  
+  .form-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #D2E6F3;
+    background: #F8FCFF;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+  }
+  
+  .form-input:focus {
+    border-color: #A7D8F0;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(167,216,240,0.4);
+  }
+  
+  .form-row {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .input-hint {
+    font-size: 12px;
+    color: #7A8A9E;
+    margin-top: 4px;
+  }
+  
+  /* ---------- BUTTON ---------- */
+  .submit-button {
+    width: 100%;
+    background: #1A3D5C;
+    color: #FFFFFF;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 14px;
+    border: none;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.25s;
+  }
+  
+  .submit-button:hover {
+    background: #244B6E;
+  }
+  
+  /* Arrow */
+  .button-arrow {
+    margin-left: 8px;
+  }
+  
